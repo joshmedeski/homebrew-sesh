@@ -5,7 +5,7 @@
 class Sesh < Formula
   desc "Smart terminal session manager"
   homepage "https://github.com/joshmedeski/sesh"
-  version "2.37.0"
+  version "2.38.0"
   license "MIT"
 
   depends_on "tmux"
@@ -13,8 +13,8 @@ class Sesh < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/joshmedeski/sesh/releases/download/v2.37.0/sesh_Darwin_x86_64.tar.gz"
-      sha256 "840f177f33df495a61d25ccf32fcf05a88831a7379eae5f0b2ec64bf9b446198"
+      url "https://github.com/joshmedeski/sesh/releases/download/v2.38.0/sesh_Darwin_x86_64.tar.gz"
+      sha256 "8af45a5741b7647be24d86297f8e39827645416937055a294f385e72e51c94a5"
 
       define_method(:install) do
         bin.install "sesh"
@@ -22,8 +22,8 @@ class Sesh < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/joshmedeski/sesh/releases/download/v2.37.0/sesh_Darwin_arm64.tar.gz"
-      sha256 "3d53595cfe9fadf2068a0925d24b21a956d95001b9835a4a2134334207f06924"
+      url "https://github.com/joshmedeski/sesh/releases/download/v2.38.0/sesh_Darwin_arm64.tar.gz"
+      sha256 "dd669f65d43055b6992c5c1cfbfc283f8ac4cd541a7fe805594706ff7e67a786"
 
       define_method(:install) do
         bin.install "sesh"
@@ -34,16 +34,16 @@ class Sesh < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/joshmedeski/sesh/releases/download/v2.37.0/sesh_Linux_x86_64.tar.gz"
-      sha256 "3c4cd942a4619657a35242ee9b0f3bfd5b6346559f16b9469ca5e66afff082d8"
+      url "https://github.com/joshmedeski/sesh/releases/download/v2.38.0/sesh_Linux_x86_64.tar.gz"
+      sha256 "a7f5b821501e726bef763f4f1d76b7e31440a6072cbe78e75d6d05433894bb26"
       define_method(:install) do
         bin.install "sesh"
         man1.install "share/man/man1/sesh.1"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/joshmedeski/sesh/releases/download/v2.37.0/sesh_Linux_arm64.tar.gz"
-      sha256 "09a96c95c6cbd3ad60f81204a57d979d13f45e24e7cb2d70f1bfcd01a4f971c1"
+      url "https://github.com/joshmedeski/sesh/releases/download/v2.38.0/sesh_Linux_arm64.tar.gz"
+      sha256 "2480ef91e248fb55d716f64dbde170a64c3b36b9a88555277fd5ce826969b554"
       define_method(:install) do
         bin.install "sesh"
         man1.install "share/man/man1/sesh.1"
